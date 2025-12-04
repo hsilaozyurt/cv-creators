@@ -1,0 +1,38 @@
+.princeton-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  font-family: 'Georgia', serif;
+  color: #222;
+}
+
+.princeton-title {
+  font-size: 26px;
+  border-bottom: 2px solid #aaa;
+  margin-bottom: 25px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.princeton-section {
+  margin-bottom: 30px;
+}
+
+.princeton-section-title {
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+.princeton-entry {
+  margin-bottom: 15px;
+}
+
+.princeton-entry p {
+  margin: 3px 0;
+}

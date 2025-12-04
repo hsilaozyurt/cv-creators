@@ -1,0 +1,119 @@
+.skillContainer {
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.skillHeader {
+  display: flex;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.skillHeader svg {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+  color: #333;
+}
+
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 240px;
+}
+
+.inputGroup label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.inputGroup input,
+.inputGroup select {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: white;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  height: 42px;
+  line-height: 1.2;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.saveOnlyBtn {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.saveOnlyBtn:hover {
+  background-color: #218838;
+}
+
+.nextBtn {
+  background-color: #3b5bdb;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.nextBtn:hover {
+  background-color: #2f4eb2;
+}
+
+.skillList {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1.5rem;
+}
+
+.skillList li {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.skillList button {
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  background: none;
+  border: none;
+}

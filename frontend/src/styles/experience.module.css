@@ -1,0 +1,135 @@
+.experience-container {
+   max-width: 900px;
+   margin: 2rem auto;
+   background-color: white;
+   padding: 2rem;
+   border-radius: 8px;
+   box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.experience-container h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.experience-preview {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 1rem;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.experience-actions button {
+  margin-left: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.experience-form .form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 220px;
+}
+
+.input-group label {
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: white;
+  resize: vertical;
+}
+
+.date-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.save-btn,
+.delete-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.save-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #43a047;
+}
+
+
+.next-btn {
+  background-color: 	#3949AB;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #3F51B5;
+}
+
+
+/* 📱 Mobil düzen */
+@media (max-width: 768px) {
+  .experience-form .form-row {
+    flex-direction: column;
+  }
+
+  .date-row {
+    flex-direction: column;
+  }
+
+  .button-row {
+    justify-content: center;
+  }
+
+  .next-btn {
+    width: 100%;
+  }
+}

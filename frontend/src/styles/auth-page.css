@@ -1,0 +1,111 @@
+/* auth-page.css */
+
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  background: linear-gradient(to right, #3f9a44, #3f9a44);
+  min-height: 600px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+.auth-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3f9a44;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-form button:hover {
+  background-color: #388e3c;
+}
+
+.promo-banner {
+  background-color: #ffffff;
+  color: #2e7d32;
+  padding: 50px 60px;
+  border-radius: 16px;
+  max-width: 1000px;
+  margin: 60px auto 40px auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.promo-banner h1 {
+  margin-bottom: 20px;
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.promo-banner p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* 👇 Yeni eklenen bilgi kutusu stili */
+
+.auth-info-banner {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 30px 40px;
+  margin: 0 auto 40px auto;
+  border-radius: 16px;
+  max-width: 800px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-info-icon {
+  font-size: 36px;
+  color: #3f9a44;
+  padding-top: 4px;
+}
+
+.auth-info-banner h3 {
+  font-size: 20px;
+  margin: 0 0 10px 0;
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.auth-info-banner p {
+  font-size: 15px;
+  color: #444;
+  margin: 0;
+  line-height: 1.6;
+}

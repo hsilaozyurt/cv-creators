@@ -1,0 +1,41 @@
+.dashboard {
+  padding: 20px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.section-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.section-tabs button {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s;
+}
+
+.section-tabs button i {
+  font-size: 18px;
+}
+
+.section-tabs button.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.section-content {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+}

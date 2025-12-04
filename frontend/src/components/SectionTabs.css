@@ -1,0 +1,92 @@
+.section-tabs-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap; /* Tek satırda tut */
+  padding: 1rem 1rem 0 1rem;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 1.5rem;
+  overflow-x: auto; /* Gerekirse kaydırma */
+}
+
+/* Sol kısım: Sekmeler */
+.section-tabs-left {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+/* Sağ kısım: Dil + Logout */
+.section-tabs-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-left: 75px; /* Template’ten sonra 10cm boşluk */
+  white-space: nowrap;
+}
+
+/* Sekme butonları */
+.section-tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.section-tabs button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  color: #333;
+  white-space: nowrap;
+}
+
+.section-tabs button:hover {
+  background-color: #e0e0e0;
+}
+
+.section-tabs button.active {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.lang-button,
+.logout-button {
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+
+.lang-button {
+  background-color: #ddd;
+  color: #333;
+}
+
+.lang-button:hover {
+  background-color: #c6c6c6;
+  transform: scale(1.05);
+}
+
+
+.logout-button {
+  background-color: #ddd;
+  color: white;
+}
+
+.logout-button:hover {
+  background-color: #c6c6c6;
+  transform: scale(1.05);
+}

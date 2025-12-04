@@ -1,0 +1,22 @@
+.step-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 1.5rem 0;
+}
+
+.step-button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ddd;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.step-button.active {
+  background-color: #4CAF50;
+  color: white;
+}
